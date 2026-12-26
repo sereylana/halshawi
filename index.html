@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HASAN ALSHAWI | Kingdom of Bahrain</title>
+  <meta name="description" content="Advising principal family enterprises, institutional asset owners, and private estates across domestic and international jurisdictions." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23091932'/%3E%3Cg stroke='%23CC9F53' stroke-width='4' stroke-linecap='round'%3E%3Cline x1='50' y1='14' x2='50' y2='86'/%3E%3Cline x1='14' y1='50' x2='86' y2='50'/%3E%3Cline x1='24' y1='24' x2='76' y2='76'/%3E%3Cline x1='76' y1='24' x2='24' y2='76'/%3E%3C/g%3E%3Cpolygon points='50,12 45,23 55,23' fill='%23CC9F53'/%3E%3Cpolygon points='50,88 45,77 55,77' fill='%23CC9F53'/%3E%3Cpolygon points='12,50 23,45 23,55' fill='%23CC9F53'/%3E%3Cpolygon points='88,50 77,45 77,55' fill='%23CC9F53'/%3E%3Cpolygon points='23,23 34,27 27,34' fill='%23CC9F53'/%3E%3Cpolygon points='77,77 66,73 73,66' fill='%23CC9F53'/%3E%3Cpolygon points='77,23 73,34 66,27' fill='%23CC9F53'/%3E%3Cpolygon points='23,77 27,66 34,73' fill='%23CC9F53'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <style>
+    :root {
+      --nammu-midnight: #091932;
+      --nammu-blue: #162A4B;
+      --enzu-dark: #162338;
+      --namma-light: #CDD1D7;
+      --namma-gray: #B6BEC8;
+      --anki-gold: #CC9F53;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--nammu-midnight);
+      color: var(--white);
+      font-family: 'Nunito Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% 0%, var(--nammu-blue) 0%, var(--nammu-midnight) 65%);
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* Header & Dingir Anchor */
+    header {
+      padding: 68px 0 44px;
+      text-align: center;
+    }
+
+    .dingir-wrap {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .dingir-svg {
+      width: 66px;
+      height: 66px;
+      display: block;
+    }
+
+    .group-wordmark {
+      font-family: 'Nunito Sans', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.34em;
+      text-transform: uppercase;
+      color: var(--namma-light);
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 20px 0 76px;
+      border-bottom: 1px solid rgba(204, 159, 83, 0.25);
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(2.15rem, 4.4vw, 3.35rem);
+      line-height: 1.22;
+      letter-spacing: 0.02em;
+      color: var(--white);
+      margin-bottom: 28px;
+    }
+
+    .hero h1 span {
+      display: block;
+    }
+
+    .hero-lead {
+      max-width: 680px;
+      margin: 0 auto;
+      font-size: 1.02rem;
+      font-weight: 300;
+      color: var(--namma-light);
+      line-height: 1.85;
+    }
+
+    /* Section Headings */
+    section {
+      padding: 72px 0;
+      border-bottom: 1px solid rgba(182, 190, 200, 0.14);
+    }
+
+    .eyebrow {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--anki-gold);
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .section-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 400;
+      font-size: 2rem;
+      color: var(--white);
+      margin-bottom: 36px;
+      letter-spacing: 0.01em;
+    }
+
+    /* Three Engagements */
+    .engagements-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background-color: rgba(22, 35, 56, 0.72);
+      border: 1px solid rgba(204, 159, 83, 0.24);
+      padding: 36px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.25s ease, transform 0.25s ease, background-color 0.25s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      border-color: var(--anki-gold);
+      background-color: rgba(22, 42, 75, 0.85);
+      transform: translateY(-3px);
+    }
+
+    .card-num {
+      font-size: 0.7rem;
+      letter-spacing: 0.24em;
+      color: var(--anki-gold);
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .card h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 400;
+      font-size: 1.55rem;
+      color: var(--white);
+      margin-bottom: 6px;
+      line-height: 1.25;
+    }
+
+    .card-sub {
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--namma-gray);
+      margin-bottom: 18px;
+      display: block;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      font-weight: 300;
+      color: var(--namma-light);
+      line-height: 1.75;
+      margin-bottom: 28px;
+    }
+
+    .card-action {
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--anki-gold);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Principal Background */
+    .principal-box {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 44px;
+      align-items: start;
+    }
+
+    .principal-box p {
+      font-size: 0.97rem;
+      font-weight: 300;
+      color: var(--namma-light);
+      line-height: 1.88;
+      margin-bottom: 18px;
+    }
+
+    .credentials-panel {
+      background-color: rgba(22, 35, 56, 0.55);
+      border-left: 2px solid var(--anki-gold);
+      padding: 24px 26px;
+    }
+
+    .credentials-panel li {
+      list-style: none;
+      font-size: 0.86rem;
+      font-weight: 300;
+      color: var(--namma-light);
+      padding: 9px 0;
+      border-bottom: 1px solid rgba(182, 190, 200, 0.12);
+    }
+
+    .credentials-panel li:last-child {
+      border-bottom: none;
+    }
+
+    .credentials-panel strong {
+      display: block;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--anki-gold);
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    /* Perspectives / Notes */
+    .notes-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .note-item {
+      border-top: 1px solid rgba(204, 159, 83, 0.35);
+      padding-top: 20px;
+      cursor: pointer;
+      transition: opacity 0.2s ease;
+    }
+
+    .note-item:hover {
+      opacity: 0.85;
+    }
+
+    .note-date {
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--namma-gray);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .note-item h4 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 400;
+      font-size: 1.32rem;
+      color: var(--white);
+      line-height: 1.35;
+      margin-bottom: 10px;
+    }
+
+    .note-item span.read-link {
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--anki-gold);
+    }
+
+    /* Footer */
+    footer {
+      padding: 56px 0 68px;
+      text-align: center;
+    }
+
+    .motto {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 1.35rem;
+      color: var(--anki-gold);
+      margin-bottom: 24px;
+      letter-spacing: 0.03em;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 26px;
+      margin-bottom: 24px;
+    }
+
+    .footer-links a {
+      color: var(--namma-light);
+      text-decoration: none;
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--anki-gold);
+    }
+
+    .footer-meta {
+      font-size: 0.74rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--namma-gray);
+      line-height: 1.9;
+    }
+
+    /* Modal System */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 13, 27, 0.86);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      z-index: 1000;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-panel {
+      background-color: var(--enzu-dark);
+      border: 1px solid rgba(204, 159, 83, 0.45);
+      max-width: 600px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 44px 40px;
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 22px;
+      right: 24px;
+      background: none;
+      border: none;
+      color: var(--namma-gray);
+      font-size: 1.4rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    .modal-close:hover {
+      color: var(--anki-gold);
+    }
+
+    .modal-panel h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 400;
+      font-size: 2rem;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .modal-cr {
+      font-size: 0.7rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--anki-gold);
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    .modal-panel p {
+      font-size: 0.95rem;
+      font-weight: 300;
+      color: var(--namma-light);
+line-height: 1.8;
+margin-bottom: 22px;
+}
+.form-prompt {
+font-size: 0.84rem;
+color: var(--namma-gray);
+margin-bottom: 16px;
+border-top: 1px solid rgba(182, 190, 200, 0.16);
+padding-top: 20px;
+}
+.field-group {
+margin-bottom: 14px;
+}
+.field-group input,
+.field-group textarea {
+width: 100%;
+background-color: var(--nammu-midnight);
+border: 1px solid rgba(182, 190, 200, 0.28);
+color: var(--white);
+padding: 13px 15px;
+font-family: 'Nunito Sans', sans-serif;
+font-size: 0.9rem;
+outline: none;
+}
+.field-group input:focus,
+.field-group textarea:focus {
+border-color: var(--anki-gold);
+}
+.btn-submit {
+width: 100%;
+background-color: transparent;
+border: 1px solid var(--anki-gold);
+color: var(--anki-gold);
+padding: 14px 20px;
+font-family: 'Nunito Sans', sans-serif;
+font-size: 0.76rem;
+font-weight: 600;
+letter-spacing: 0.26em;
+text-transform: uppercase;
+cursor: pointer;
+transition: background-color 0.2s ease, color 0.2s ease;
+margin-top: 6px;
+}
+.btn-submit:hover {
+background-color: var(--anki-gold);
+color: var(--nammu-midnight);
+}
+.direct-email-note {
+margin-top: 14px;
+text-align: center;
+font-size: 0.78rem;
+color: var(--namma-gray);
+}
+.direct-email-note a {
+color: var(--namma-light);
+text-decoration: underline;
+}
+@media (max-width: 820px) {
+.engagements-grid,
+.principal-box,
+.notes-list {
+grid-template-columns: 1fr;
+}
+.modal-panel {
+padding: 34px 24px;
+}
+}
+
+
+Hasan Alshawi
+
+Preserving Order.
+Governing Growth.
+Anchoring Legacy.
