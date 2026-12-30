@@ -10,64 +10,64 @@
   <link href="https://googleapis.com" rel="stylesheet">
 <link rel="icon" type="image/png" href="dingir.png" />  
   <style>
-    :root { --nammu-midnight:#091932; --nammu-blue:#162A4B; --enzu-dark:#162338; --namma-light:#ECEEF1; --namma-gray:#525E6E; --anki-gold:#CC9F53; --white:#FFFFFF; }
+    :root { --nammu-midnight:#091932; --nammu-blue:#162A4B; --enzu-dark:#162338; --namma-light:#F3F4F6; --namma-gray:#5A6577; --anki-gold:#CC9F53; --white:#FFFFFF; }
     * { box-sizing:border-box; margin:0; padding:0; }
     html { scroll-behavior:smooth; }
-    body { background-color:var(--namma-light); color:var(--nammu-midnight); font-family:'Nunito Sans',sans-serif; font-weight:300; line-height:1.75; -webkit-font-smoothing:antialiased; }
+    body { background-color:var(--white); color:var(--nammu-midnight); font-family:'Nunito Sans',sans-serif; font-weight:300; line-height:1.75; -webkit-font-smoothing:antialiased; }
     .container { max-width:1040px; margin:0 auto; padding:0 28px; }
     header { padding:72px 0 44px; text-align:center; }
     .dingir-wrap { width:190px; height:190px; margin:0 auto 12px; display:flex; align-items:center; justify-content:center; }
-    .brand-eyebrow { font-size:12px; font-weight:600; letter-spacing:0.34em; text-transform:uppercase; color:var(--enzu-dark); }
+    .brand-eyebrow { font-size:12px; font-weight:600; letter-spacing:0.34em; text-transform:uppercase; color:var(--anki-gold); }
     .hero { padding:32px 0 84px; text-align:center; max-width:780px; margin:0 auto; }
     h1 { font-family:'Cormorant Garamond',Georgia,serif; font-size:clamp(36px,5vw,54px); font-weight:400; line-height:1.18; color:var(--nammu-midnight); margin-bottom:26px; }
-    .gold-rule { width:72px; height:1px; background-color:var(--enzu-dark); margin:0 auto 28px; }
-    .hero-sub { font-size:16px; color:var(--namma-gray); max-width:650px; margin:0 auto; line-height:1.85; }
-    section { padding:72px 0; border-top:1px solid rgba(9,25,50,0.14); }
-    .section-label { font-size:11px; font-weight:700; letter-spacing:0.28em; text-transform:uppercase; color:var(--enzu-dark); margin-bottom:12px; display:block; }
+    .gold-rule { width:72px; height:1px; background-color:var(--anki-gold); margin:0 auto 28px; }
+    .hero-sub { font-size:16px; color:var(--nammu-blue); max-width:650px; margin:0 auto; line-height:1.85; }
+    section { padding:72px 0; border-top:1px solid rgba(9,25,50,0.10); }
+    .section-label { font-size:11px; font-weight:700; letter-spacing:0.28em; text-transform:uppercase; color:var(--anki-gold); margin-bottom:12px; display:block; }
     .section-heading { font-family:'Cormorant Garamond',Georgia,serif; font-size:34px; font-weight:400; color:var(--nammu-midnight); margin-bottom:40px; }
     .engagements-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
-    .engagement-card { background-color:var(--white); border:1px solid rgba(9,25,50,0.16); padding:36px 28px; display:flex; flex-direction:column; justify-content:space-between; transition:border-color 0.25s ease,transform 0.25s ease; cursor:pointer; }
-    .engagement-card:hover { border-color:var(--nammu-midnight); transform:translateY(-2px); }
+    .engagement-card { background-color:var(--namma-light); border:1px solid rgba(204,159,83,0.32); padding:36px 28px; display:flex; flex-direction:column; justify-content:space-between; transition:border-color 0.25s ease,transform 0.25s ease; cursor:pointer; }
+    .engagement-card:hover { border-color:var(--anki-gold); transform:translateY(-2px); }
     .card-num { font-size:11px; font-weight:700; letter-spacing:0.24em; color:var(--namma-gray); margin-bottom:14px; display:block; }
     .card-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:400; color:var(--nammu-midnight); margin-bottom:6px; }
     .card-division { font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--namma-gray); margin-bottom:18px; display:block; }
-    .card-desc { font-size:14.5px; color:var(--enzu-dark); margin-bottom:28px; line-height:1.75; }
-    .card-action { font-size:11px; font-weight:700; letter-spacing:0.24em; text-transform:uppercase; color:var(--nammu-midnight); display:inline-flex; align-items:center; gap:8px; }
+    .card-desc { font-size:14.5px; color:var(--nammu-blue); margin-bottom:28px; line-height:1.75; }
+    .card-action { font-size:11px; font-weight:700; letter-spacing:0.24em; text-transform:uppercase; color:var(--anki-gold); display:inline-flex; align-items:center; gap:8px; }
     .profile-grid { display:grid; grid-template-columns:1.2fr 0.8fr; gap:48px; align-items:start; }
-    .profile-copy p { color:var(--enzu-dark); font-size:15.5px; margin-bottom:20px; line-height:1.85; }
-    .profile-meta { background-color:var(--white); border-left:2px solid var(--nammu-midnight); padding:28px; }
+    .profile-copy p { color:var(--nammu-blue); font-size:15.5px; margin-bottom:20px; line-height:1.85; }
+    .profile-meta { background-color:var(--namma-light); border-left:2px solid var(--anki-gold); padding:28px; }
     .meta-item { margin-bottom:20px; }
     .meta-item:last-child { margin-bottom:0; }
-    .meta-title { font-size:10.5px; font-weight:700; letter-spacing:0.22em; text-transform:uppercase; color:var(--nammu-midnight); margin-bottom:4px; }
-    .meta-val { font-size:14px; color:var(--enzu-dark); }
+    .meta-title { font-size:10.5px; font-weight:700; letter-spacing:0.22em; text-transform:uppercase; color:var(--anki-gold); margin-bottom:4px; }
+    .meta-val { font-size:14px; color:var(--nammu-midnight); }
     .notes-list { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
-    .note-card { border-top:1px solid rgba(9,25,50,0.24); padding-top:22px; cursor:pointer; }
+    .note-card { border-top:1px solid rgba(204,159,83,0.45); padding-top:22px; cursor:pointer; }
     .note-date { font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--namma-gray); margin-bottom:10px; display:block; }
     .note-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:24px; font-weight:400; color:var(--nammu-midnight); margin-bottom:12px; line-height:1.3; }
-    .note-excerpt { font-size:14px; color:var(--enzu-dark); margin-bottom:16px; }
-    footer { border-top:1px solid rgba(9,25,50,0.14); padding:60px 0 68px; text-align:center; }
-    .motto { font-family:'Cormorant Garamond',Georgia,serif; font-style:italic; font-size:23px; color:var(--nammu-midnight); margin-bottom:24px; text-transform:none; }
+    .note-excerpt { font-size:14px; color:var(--nammu-blue); margin-bottom:16px; }
+    footer { background-color:var(--namma-light); border-top:1px solid rgba(9,25,50,0.10); padding:60px 0 68px; text-align:center; margin-top:24px; }
+    .motto { font-family:'Cormorant Garamond',Georgia,serif; font-style:italic; font-size:23px; color:var(--anki-gold); margin-bottom:24px; text-transform:none; }
     .footer-links { display:flex; justify-content:center; flex-wrap:wrap; gap:28px; margin-bottom:26px; }
-    .footer-links a { color:var(--enzu-dark); text-decoration:none; font-size:11.5px; font-weight:600; letter-spacing:0.22em; text-transform:uppercase; transition:color 0.2s ease; }
-    .footer-links a:hover { color:var(--nammu-midnight); }
+    .footer-links a { color:var(--nammu-midnight); text-decoration:none; font-size:11.5px; font-weight:600; letter-spacing:0.22em; text-transform:uppercase; transition:color 0.2s ease; }
+    .footer-links a:hover { color:var(--anki-gold); }
     .footer-legal { font-size:11px; letter-spacing:0.18em; text-transform:uppercase; color:var(--namma-gray); line-height:1.9; }
     .modal-backdrop { position:fixed; inset:0; background:rgba(9,25,50,0.72); display:none; align-items:center; justify-content:center; padding:24px; z-index:1000; }
     .modal-backdrop.active { display:flex; }
-    .modal-box { background-color:var(--white); border:1px solid var(--nammu-midnight); max-width:580px; width:100%; max-height:90vh; overflow-y:auto; padding:42px 38px; position:relative; }
+    .modal-box { background-color:var(--white); border:1px solid var(--anki-gold); max-width:580px; width:100%; max-height:90vh; overflow-y:auto; padding:42px 38px; position:relative; }
     .modal-close { position:absolute; top:20px; right:24px; background:none; border:none; color:var(--nammu-midnight); font-size:24px; cursor:pointer; line-height:1; }
-    .modal-close:hover { color:var(--namma-gray); }
-    .modal-eyebrow { font-size:11px; font-weight:700; letter-spacing:0.26em; text-transform:uppercase; color:var(--enzu-dark); margin-bottom:10px; display:block; }
+    .modal-close:hover { color:var(--anki-gold); }
+    .modal-eyebrow { font-size:11px; font-weight:700; letter-spacing:0.26em; text-transform:uppercase; color:var(--anki-gold); margin-bottom:10px; display:block; }
     .modal-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:34px; font-weight:400; color:var(--nammu-midnight); margin-bottom:12px; }
     .modal-cr { font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--namma-gray); margin-bottom:20px; display:block; }
-    .modal-body { font-size:15px; color:var(--enzu-dark); margin-bottom:26px; line-height:1.8; }
+    .modal-body { font-size:15px; color:var(--nammu-blue); margin-bottom:26px; line-height:1.8; }
     .form-prompt { font-size:13px; color:var(--nammu-midnight); margin-bottom:16px; }
     .form-group { margin-bottom:14px; }
-    .form-group input,.form-group textarea { width:100%; background-color:var(--namma-light); border:1px solid rgba(9,25,50,0.24); padding:13px 16px; color:var(--nammu-midnight); font-family:'Nunito Sans',sans-serif; font-size:14px; outline:none; }
-    .form-group input:focus,.form-group textarea:focus { border-color:var(--nammu-midnight); }
+    .form-group input,.form-group textarea { width:100%; background-color:var(--namma-light); border:1px solid rgba(9,25,50,0.18); padding:13px 16px; color:var(--nammu-midnight); font-family:'Nunito Sans',sans-serif; font-size:14px; outline:none; }
+    .form-group input:focus,.form-group textarea:focus { border-color:var(--anki-gold); }
     .btn-gold { background-color:var(--nammu-midnight); border:1px solid var(--nammu-midnight); color:var(--white); padding:13px 28px; font-family:'Nunito Sans',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.24em; text-transform:uppercase; cursor:pointer; transition:all 0.2s ease; width:100%; }
-    .btn-gold:hover { background-color:var(--enzu-dark); color:var(--white); }
+    .btn-gold:hover { background-color:var(--anki-gold); border-color:var(--anki-gold); color:var(--nammu-midnight); }
     .direct-email { margin-top:16px; text-align:center; font-size:12px; color:var(--namma-gray); }
-    .direct-email a { color:var(--nammu-midnight); text-decoration:none; font-weight:600; }
+    .direct-email a { color:var(--anki-gold); text-decoration:none; font-weight:600; }
     @media (max-width:840px) { .engagements-grid,.profile-grid,.notes-list { grid-template-columns:1fr; } .modal-box { padding:34px 24px; } }
   </style>
 </head>
